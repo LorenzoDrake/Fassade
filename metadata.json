@@ -1,0 +1,6 @@
+{
+  "name": "Trapezblech Rechner",
+  "description": "Инженерный калькулятор для расчета профнастила стен, крыш и доборных элементов Ortganghaube с экспортом в Excel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
